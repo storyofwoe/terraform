@@ -1,1 +1,4 @@
 aws/
+learning-terraform/.terraform
+learning-terraform/.terraform.lock.hcl
+learning-terraform/terraform.tfstate
